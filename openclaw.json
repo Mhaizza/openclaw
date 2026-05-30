@@ -1,0 +1,299 @@
+{
+  "agents": {
+    "defaults": {
+      "experimental": {
+        "localModelLean": true
+      },
+      "model": {
+        "primary": "openrouter/anthropic/claude-sonnet-4-6",
+        "fallbacks": [
+          "openrouter/deepseek/deepseek-v4-flash",
+          "ollama/qwen2.5-coder:7b",
+          "ollama/qwen2.5-coder:1.5b"
+        ]
+      },
+      "models": {
+        "openrouter/anthropic/claude-sonnet-4-6": {
+          "alias": "Cloud-Coder"
+        },
+        "openrouter/deepseek/deepseek-v4-flash": {
+          "alias": "Cloud-Fast"
+        },
+        "ollama/gemma4:latest": {
+          "alias": "Gemma4"
+        },
+        "ollama/qwen2.5-coder:7b": {
+          "alias": "Coder"
+        },
+        "ollama/qwen2.5-coder:1.5b": {
+          "alias": "Coder-Lite"
+        },
+        "ollama/qwen2.5:0.5b": {
+          "alias": "General"
+        }
+      },
+      "workspace": "C:\\Users\\lnwka\\.openclaw\\workspace",
+      "skills": []
+    },
+    "list": [
+      {
+        "id": "main",
+        "default": true
+      }
+    ]
+  },
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "639f335c70604fca16e8767d44db9470dba10b4ebdd7dde9"
+    },
+    "bind": "loopback",
+    "mode": "local",
+    "port": 18789,
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "meta": {
+    "lastTouchedAt": "2026-05-29T13:40:35.292Z",
+    "lastTouchedVersion": "2026.5.27"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "openrouter": {
+        "apiKey": "OPENROUTER_API_KEY",
+        "baseUrl": "https://openrouter.ai/api/v1"
+      },
+      "ollama": {
+        "api": "ollama",
+        "apiKey": "OLLAMA_API_KEY",
+        "baseUrl": "http://127.0.0.1:11434",
+        "timeoutSeconds": 600,
+        "models": [
+          {
+            "compat": {
+              "supportsTools": true,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 128000,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "gemma4:latest",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "gemma4:latest",
+            "reasoning": false
+          },
+          {
+            "compat": {
+              "supportsTools": false,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 32768,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "qwen2.5:0.5b",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "qwen2.5:0.5b",
+            "reasoning": false
+          },
+          {
+            "compat": {
+              "supportsTools": false,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 16384,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "deepseek-coder:1.3b-instruct",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "deepseek-coder:1.3b-instruct",
+            "reasoning": false
+          },
+          {
+            "compat": {
+              "supportsTools": false,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 16384,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "deepseek-coder:1.3b",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "deepseek-coder:1.3b",
+            "reasoning": false
+          },
+          {
+            "compat": {
+              "supportsTools": false,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 32768,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "qwen2.5-coder:0.5b",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "qwen2.5-coder:0.5b",
+            "reasoning": false
+          },
+          {
+            "compat": {
+              "supportsTools": false,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 32768,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "qwen2.5-coder:1.5b",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "qwen2.5-coder:1.5b",
+            "reasoning": false
+          },
+          {
+            "compat": {
+              "supportsTools": false,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 32768,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "qwen2.5-coder:7b",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "qwen2.5-coder:7b",
+            "reasoning": false
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "openrouter": {
+        "enabled": true
+      },
+      "ollama": {
+        "enabled": true
+      },
+      "telegram": {
+        "enabled": true
+      }
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "minimal",
+    "byProvider": {
+      "telegram": {
+        "profile": "minimal"
+      }
+    },
+    "web": {
+      "search": {
+        "enabled": false,
+        "provider": "ollama"
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-05-29T11:50:50.003Z",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local",
+    "lastRunVersion": "2026.5.27"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "commands": {
+        "native": false,
+        "nativeSkills": false
+      },
+      "streaming": {
+        "mode": "off"
+      },
+      "network": {
+        "autoSelectFamily": false
+      },
+      "groups": {
+        "*": {
+          "requireMention": true
+        }
+      },
+      "botToken": "8638295912:AAEVfWwDwP1MViMBhDpMqyjdqZSGjs9-Zq8"
+    }
+  },
+  "bindings": [
+    {
+      "type": "route",
+      "agentId": "main",
+      "match": {
+        "channel": "telegram",
+        "accountId": "default"
+      }
+    }
+  ],
+  "commands": {
+    "ownerAllowFrom": [
+      "telegram:1296487040"
+    ]
+  },
+  "auth": {
+    "profiles": {
+      "openrouter:default": {
+        "provider": "openrouter",
+        "mode": "api_key"
+      }
+    }
+  }
+}

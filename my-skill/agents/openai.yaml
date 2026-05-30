@@ -1,0 +1,10 @@
+# OpenAI agent configuration (placeholder)
+# Adjust model and parameters for your deployment.
+
+model: gpt-4o
+temperature: 0.7
+max_tokens: 4096
+top_p: 1.0
+
+# Optional: system prompt path or inline override
+# system_prompt: "You are a helpful assistant."
